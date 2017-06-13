@@ -3,7 +3,7 @@
 ## 1. Marvel Challenge
 
 ### Componentes
-La aplicación web está creada usando React server rendering,. Esta SPA esta basada 100% en Javascript. La idea es utilizar todo el potencial que brinda ReactJs.
+La aplicación web está creada usando React server rendering. Esta SPA esta basada 100% en Javascript. La idea es utilizar todo el potencial que brinda ReactJs.
 
 En la imagen se puede apreciar la estructura de componentes de la SPA.
 ![flow](https://user-images.githubusercontent.com/13356409/27064947-a814c364-4fbf-11e7-81bc-eb77ce81d0a5.jpg)
