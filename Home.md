@@ -55,7 +55,23 @@ SelectComic: Encargado de renderizar el valor del popup donde se muestra la info
 Cómo se había mencionado previamente los datos van desde Main hasta el último de los componentes que los necesite. Se escogió esta forma ya que así se tiene control sobre los métodos. La información baja por los componentes y luego regresa al método de Main, esto para mantener actualizada la información en otros componentes que no fueran hermanos de los más inferiores.
 
 
-
-
 ## 2. Code Refactoring
+
+### Malas Prácticas en el código
+
+**Comentarios de código:** 
+
+Lo primero que noto son los comentarios de código que no se está ejecutando tanto como console.log o comentarios en varias líneas. Esos comentarios es prudente borrarlos cuando se manda a producción la aplicación ya que no aportan nada al producto final. Lo que hacen es confundir a quien lee el código.
+
+**Condicionales con objetos nulos:**
+
+Esto muchas veces no tiene mucho sentido es decir, una expresión if(servicio != NULL) podría ser más legible con algo como if( servicio ). Es decir solo se está poniendo la condicional cuando servicio exista.
+
+**Condicionales con numeros como strings:** 
+
+Una buena práctica es mantener al los números como números y no como caracteres, ya que noto que se compara un id que en teoría debe ser tipo numérico con un string, lo cual no tiene mucho sentido, a menos que se necesite hacer.
+
+### Refactorización del código
+
+
 ## 3. Preguntas
