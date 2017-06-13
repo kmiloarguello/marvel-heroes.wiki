@@ -24,7 +24,7 @@ Este es el componente principal de la aplicación, desde acá se crean los méto
 
 `addFavorite()`  Encargado de añadir nuevos comics favoritos.
 
-`resetComponentComic()`  Encargado de añadir nuevos comics favoritos.
+`resetComponentComic()`  Encargado de resetear el componente que muestra el comic seleccionado.
 
 En Main se inicializan las busquedas a traves de componenDidUpdate y se van actualizando por medio de los métodos. La conexión con la API es a traves de promesas, las cuales nos brindan una gran ventaja para ir interactuando con los datos.
 
