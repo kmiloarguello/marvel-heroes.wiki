@@ -72,6 +72,16 @@ Esto muchas veces no tiene mucho sentido es decir, una expresión if(servicio !=
 Una buena práctica es mantener al los números como números y no como caracteres, ya que noto que se compara un id que en teoría debe ser tipo numérico con un string, lo cual no tiene mucho sentido, a menos que se necesite hacer.
 
 ### Refactorización del código
-
+![exe2](https://user-images.githubusercontent.com/13356409/27065215-86f599cc-4fc1-11e7-907a-e25d91c085f2.png)
 
 ## 3. Preguntas
+
+### Primera pregunta: 
+
+En el desarrollo de software el Principio de Responsabilidad Única (siglas en inglés SRP) establece que cuando se creen los módulos o componentes de la aplicación, cada módulo o componente debe ser responsable por una sola tarea. Esto ayuda a que el código esté más organizado, legible y lo más importante, pueda ser escalable. Este principio es muy aplicado en el desarrollo de software. Librerias como Angular o React se enfocan en que se puedan componentes que cumplan una tarea específica y que además sean reusables. En Javascript en general este principio se ve aplicado cuando se desarrolla un tipo de Programación Funcional.
+
+### Segunda pregunta: 
+
+En mi opinión “buen” código es por ejemplo cuando el código basado en módulos o componentes reusables y que cumplen una tarea específica. Esto ya que lo hace más entendible, legible y que ocupe menos bytes en memoria.
+
+
